@@ -3,63 +3,70 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout>
-  <!-- 1. FIRST SCREEN (HERO + PROOF STRIP LOCKED TO VIEWPORT) -->
-  <div class="first-screen">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-left">
-          <div class="eyebrow">Coimbatore · Tamil Nadu & Karnataka MSMEs</div>
-          <h1 class="display hero-title">
-            Practical help for your <span>MSME.</span>
-          </h1>
-          <div class="trust-pills">
-            <span>Clear scope</span>
-            <span>Agreed fees</span>
-            <span>Independent of GeM & govt</span>
-          </div>
-        </div>
+  <!-- 1. PURE, SPACIOUS HERO (BERRY READER STYLE) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left hero-anim-1">
+        <span class="eyebrow">Coimbatore · Tamil Nadu & Karnataka</span>
+        <h1 class="display hero-title">
+          Practical <em>help</em> for your MSME.
+        </h1>
+        <p class="hero-trust">Clear scope · Agreed fees · Independent of GeM & government</p>
+      </div>
 
-        <div class="hero-right">
-          <p class="hero-sub">
-            Come to Porul for a phone-friendly company website, GeM registration and listings, digital signatures, marketing support, or a government scheme assessment.
-          </p>
-          <div class="hero-ctas">
-            <a href="#services" class="btn btn-primary">Explore services ↓</a>
-            <a href="https://wa.me/918939357690" target="_blank" rel="noopener" class="btn btn-outline">
-              Chat on WhatsApp
-            </a>
-          </div>
+      <div class="hero-right hero-anim-2">
+        <p class="hero-sub">
+          Come to Porul for a phone-friendly company website, GeM registration and listings, digital signatures, marketing support, or a government scheme assessment.
+        </p>
+        <div class="hero-ctas hero-anim-3">
+          <a href="#services" class="btn btn-primary">Explore services ↓</a>
+          <a href="https://wa.me/918939357690" target="_blank" rel="noopener" class="btn btn-outline">
+            Chat on WhatsApp
+          </a>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="proof-strip">
-      <div class="container proof-grid">
-        <div class="proof-item">
-          <strong>Coimbatore, TN</strong>
-          <span>Built for South Indian MSMEs</span>
-        </div>
-        <div class="proof-item">
-          <strong>5+ Years</strong>
-          <span>GeM & tender support experience</span>
-        </div>
-        <div class="proof-item">
-          <strong>5 Free Guides</strong>
-          <span>GeM, DSC, Udyam & schemes</span>
-        </div>
-        <div class="proof-item">
-          <strong>0% Hype</strong>
-          <span>Scope & fees agreed before work</span>
-        </div>
+  <!-- 1.5 SLOW MATTE PROOF MARQUEE (BELOW FIRST SCREEN) -->
+  <section class="marquee-band" aria-label="Porul key facts">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>Coimbatore, Tamil Nadu</span>
+        <span class="sep">·</span>
+        <span>5+ Years GeM & Tender Experience</span>
+        <span class="sep">·</span>
+        <span>TN & Karnataka Scheme Assessments</span>
+        <span class="sep">·</span>
+        <span>5 Practical MSME Guides</span>
+        <span class="sep">·</span>
+        <span>Independent Shop-Floor Reporting</span>
+        <span class="sep">·</span>
+        <span>Zero Automated Submissions</span>
+        <span class="sep">·</span>
       </div>
-    </section>
-  </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span>Coimbatore, Tamil Nadu</span>
+        <span class="sep">·</span>
+        <span>5+ Years GeM & Tender Experience</span>
+        <span class="sep">·</span>
+        <span>TN & Karnataka Scheme Assessments</span>
+        <span class="sep">·</span>
+        <span>5 Practical MSME Guides</span>
+        <span class="sep">·</span>
+        <span>Independent Shop-Floor Reporting</span>
+        <span class="sep">·</span>
+        <span>Zero Automated Submissions</span>
+        <span class="sep">·</span>
+      </div>
+    </div>
+  </section>
 
-  <!-- 2. SERVICES: PROBLEM-FIRST + SPACIOUS HALF-HEIGHT ZIG-ZAG + ZERO-SHIFT HOVER -->
+  <!-- 2. SERVICES: STAGGERED HALF-HEIGHT ZIG-ZAG + ZERO-SHIFT HOVER -->
   <section id="services" class="section section-alt">
     <div class="container">
-      <div class="section-head">
-        <div class="eyebrow">Our Services</div>
+      <div class="section-head reveal">
+        <span class="eyebrow">01 — Services</span>
         <h2 class="display section-title">What can we help with?</h2>
         <p class="section-sub">
           Rejected GeM catalogues, phone-broken websites, or unclear TN/KA scheme rules shouldn't stall your shop.
@@ -67,13 +74,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </div>
 
       <div class="zigzag-grid">
-        <article class="service-card">
+        <article class="service-card reveal" style="transition-delay: 0ms;">
           <div class="card-top">
             <div>
               <span class="card-num">01</span>
               <h3>Company website</h3>
             </div>
-            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
               <rect x="3" y="4" width="18" height="14" rx="2" />
               <path d="M8 20h8M12 18v2" />
             </svg>
@@ -91,13 +98,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
         </article>
 
-        <article class="service-card offset">
+        <article class="service-card offset reveal" style="transition-delay: 100ms;">
           <div class="card-top">
             <div>
               <span class="card-num">02</span>
               <h3>GeM registration & listings</h3>
             </div>
-            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
               <path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z" />
               <path d="M9 12l2 2 4-4" />
             </svg>
@@ -115,13 +122,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
         </article>
 
-        <article class="service-card">
+        <article class="service-card reveal" style="transition-delay: 160ms;">
           <div class="card-top">
             <div>
               <span class="card-num">03</span>
               <h3>Marketing support</h3>
             </div>
-            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
               <path d="M4 11V7a1 1 0 0 1 1-1h3l8-3v14l-8-3H5a1 1 0 0 1-1-1v-4z" />
               <path d="M8 14l1.5 5" />
             </svg>
@@ -138,13 +145,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
         </article>
 
-        <article class="service-card offset">
+        <article class="service-card offset reveal" style="transition-delay: 240ms;">
           <div class="card-top">
             <div>
               <span class="card-num">04</span>
               <h3>Government scheme assessment</h3>
             </div>
-            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
               <path d="M3 10h18M5 10v8M10 10v8M14 10v8M19 10v8M3 18h18M12 3l9 5H3l9-5z" />
             </svg>
           </div>
@@ -167,13 +174,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <!-- 3. CURVED SCROLL-DRAW PIPELINE -->
   <section id="process" class="section">
     <div class="container">
-      <div class="section-head-split">
+      <div class="section-head-split reveal">
         <div>
-          <div class="eyebrow">Working with Porul</div>
-          <h2 class="display section-title">Four steps, clear scope.</h2>
+          <span class="eyebrow">02 — Working with Porul</span>
+          <h2 class="display section-title">Four steps, <em>clear</em> scope.</h2>
         </div>
         <p class="section-sub" style="max-width: 340px;">
-          Scroll through how a project moves from your first message to full handover.
+          A conversation first, then a written brief—no automated submissions or hidden fees.
         </p>
       </div>
 
@@ -182,14 +189,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <path
             d="M 140 50 C 480 50, 660 110, 640 185 C 620 260, 180 240, 160 325 C 140 410, 440 450, 660 470"
             stroke="var(--border)"
-            stroke-width="6"
+            stroke-width="4"
             stroke-linecap="round"
           />
           <path
             id="curve-progress"
             d="M 140 50 C 480 50, 660 110, 640 185 C 620 260, 180 240, 160 325 C 140 410, 440 450, 660 470"
             stroke="var(--accent)"
-            stroke-width="6"
+            stroke-width="4"
             stroke-linecap="round"
           />
         </svg>
@@ -198,7 +205,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <div class="curve-node node-left" data-threshold="0.12">
             <span class="node-dot">01</span>
             <div class="node-card">
-              <span class="step-badge">No obligation</span>
+              <span class="step-label">01 · No obligation</span>
               <h4>Tell us what you need</h4>
               <p>Prepare a brief in your browser or message us on WhatsApp. Nothing is sent automatically.</p>
             </div>
@@ -207,7 +214,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <div class="curve-node node-right" data-threshold="0.38">
             <span class="node-dot">02</span>
             <div class="node-card">
-              <span class="step-badge">Written quote</span>
+              <span class="step-label">02 · Written quote</span>
               <h4>Agree scope & fee</h4>
               <p>We check if Porul can help, then confirm deliverables, timeline, and fee before starting.</p>
             </div>
@@ -216,7 +223,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <div class="curve-node node-left" data-threshold="0.64">
             <span class="node-dot">03</span>
             <div class="node-card">
-              <span class="step-badge">Privacy-first</span>
+              <span class="step-label">03 · Privacy-first</span>
               <h4>Start with a shared brief</h4>
               <p>Share only what is needed. We never ask for portal passwords, OTPs, Aadhaar, or bank docs.</p>
             </div>
@@ -225,7 +232,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <div class="curve-node node-right" data-threshold="0.88">
             <span class="node-dot">04</span>
             <div class="node-card">
-              <span class="step-badge">Full handover</span>
+              <span class="step-label">04 · Full handover</span>
               <h4>Deliver & hand over</h4>
               <p>Website source files and access, or your written GeM / scheme checklist and review call.</p>
             </div>
@@ -235,72 +242,75 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <!-- 4. PRACTICAL GUIDES (3-COLUMN Q&A CARDS) -->
+  <!-- 4. PRACTICAL GUIDES (LEFT ACCENT BORDER + SEQUENTIAL FADE) -->
   <section class="section section-alt">
     <div class="container">
-      <div class="section-head-split">
+      <div class="section-head-split reveal">
         <div>
-          <div class="eyebrow">Practical Guides</div>
+          <span class="eyebrow">03 — Practical Guides</span>
           <h2 class="display section-title">Start with a useful answer.</h2>
         </div>
         <a href="/guides/" class="text-link">All practical guides →</a>
       </div>
 
       <div class="qa-grid">
-        <a href="/guides/gem-seller-registration/" class="qa-card">
+        <a href="/guides/gem-seller-registration/" class="qa-card reveal" style="transition-delay: 0ms;">
           <span class="guide-tag">GeM</span>
           <h3>What should you prepare for seller registration?</h3>
           <p>Separate account setup, product categories, and bid readiness before touching the portal.</p>
-          <span class="qa-action">Read checklist</span>
+          <span class="qa-action">Read checklist →</span>
         </a>
 
-        <a href="/guides/gem-catalogue-rejected/" class="qa-card">
+        <a href="/guides/gem-catalogue-rejected/" class="qa-card reveal" style="transition-delay: 110ms;">
           <span class="guide-tag">GeM</span>
           <h3>What can you do when a catalogue is rejected?</h3>
           <p>Start with the exact rejection reason in your seller account instead of re-submitting unchanged.</p>
-          <span class="qa-action">Read checklist</span>
+          <span class="qa-action">Read checklist →</span>
         </a>
 
-        <a href="/guides/msme-incentives-after-machinery-purchase/" class="qa-card">
+        <a href="/guides/msme-incentives-after-machinery-purchase/" class="qa-card reveal" style="transition-delay: 220ms;">
           <span class="guide-tag">Schemes</span>
           <h3>Already bought machinery? Here's what to check.</h3>
           <p>Check your state incentive window (like TN portal & Karnataka 2025–30 rules) against invoice dates.</p>
-          <span class="qa-action">Read checklist</span>
+          <span class="qa-action">Read checklist →</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- 5. CLOSER TO THE WORK -->
+  <!-- 5. CLOSER TO THE WORK (FUME-STYLE CLEAN PHOTOGRAPHY) -->
   <section class="section">
     <div class="container">
-      <div class="section-head-split">
+      <div class="section-head-split reveal">
         <div>
-          <div class="eyebrow">Independent Reporting · Free to Read</div>
+          <span class="eyebrow">04 — Independent Reporting</span>
           <h2 class="display section-title">Closer to the work.</h2>
-          <p class="section-sub">Featured companies are not presented as Porul clients. Paid work is labelled.</p>
+          <p class="section-sub">Free to read. Featured companies are not presented as Porul clients.</p>
         </div>
         <a href="/about/" class="text-link">Our editorial standards →</a>
       </div>
 
       <div class="editorial-grid">
-        <a href="/stories/orbit-laser-cutting/" class="editorial-card">
-          <div class="editorial-thumb has-photo">
-            <img src="/images/orbit-thumb.jpg" alt="Orbit Laser Cutting shop floor" onerror="this.style.display='none'" />
-            <span>Hosur, Tamil Nadu · Shop-Floor Story</span>
+        <a href="/stories/orbit-laser-cutting/" class="editorial-card reveal" style="transition-delay: 0ms;">
+          <div class="fume-frame">
+            <img src="/images/orbit-thumb.jpg" alt="Orbit Laser Cutting shop floor in Hosur" onerror="this.style.display='none'" />
           </div>
-          <div class="editorial-meta">Company story · 4 min · Updated 3 Sept 2026</div>
-          <h3>Orbit Laser Cutting: the work between cut and dispatch.</h3>
+          <div class="editorial-meta">Company Story · Hosur, TN · 4 min · Updated 3 Sept 2026</div>
+          <h3 class="display">Orbit Laser Cutting: the work between cut and dispatch.</h3>
           <p>In Hosur, a sheet-metal job becomes useful only when cutting, bending, fabrication, and final hand-offs hold together.</p>
           <span class="read-more">Read the story →</span>
         </a>
 
-        <a href="/intelligence/pli-scheme-tn-precision-engineering/" class="editorial-card">
-          <div class="editorial-thumb thumb-policy" aria-hidden="true">
-            <span>Policy Reality Check · Sector Intelligence</span>
+        <a href="/intelligence/pli-scheme-tn-precision-engineering/" class="editorial-card reveal" style="transition-delay: 120ms;">
+          <div class="fume-frame policy-plate">
+            <div class="plate-inner">
+              <span class="plate-kicker">Sector Intelligence</span>
+              <span class="plate-stat">PLI & ECMS</span>
+              <span class="plate-sub">Tamil Nadu Precision Engineering · Reality Check</span>
+            </div>
           </div>
-          <div class="editorial-meta">Policy · 5 min · Updated 3 Sept 2026</div>
-          <h3>What PLI and ECMS actually mean for a TN machine shop.</h3>
+          <div class="editorial-meta">Policy Analysis · 5 min · Updated 3 Sept 2026</div>
+          <h3 class="display">What PLI and ECMS actually mean for a TN machine shop.</h3>
           <p>The schemes show manufacturing activity in Tamil Nadu, but neither turns a generic job shop into an eligible applicant or guarantees demand.</p>
           <span class="read-more">Read the analysis →</span>
         </a>
@@ -308,25 +318,52 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <!-- 6. THE ROOM + BOTTOM CTA -->
+  <!-- 6. 3-NODE COMMUNICATION FLOW + THE ROOM + FINAL CTA -->
   <section class="section section-alt">
     <div class="container">
-      <div class="room-banner">
+      <div class="comm-box reveal">
+        <div class="comm-head">
+          <span class="eyebrow">05 — Communication Flow</span>
+          <h3 class="display" style="font-size: 1.75rem;">How your request turns into delivered work</h3>
+        </div>
+
+        <div class="comm-diagram">
+          <div class="comm-node">
+            <div class="mini-preview">WhatsApp / Browser Brief</div>
+            <span class="comm-tag">01 · You (MSME)</span>
+            <p>Share your requirement in plain words—zero sensitive docs.</p>
+          </div>
+          <div class="comm-connector" aria-hidden="true">→</div>
+          <div class="comm-node">
+            <div class="mini-preview">Written Scope + Fee</div>
+            <span class="comm-tag">02 · Porul Review</span>
+            <p>We confirm fit, exact deliverables, and fee before work starts.</p>
+          </div>
+          <div class="comm-connector" aria-hidden="true">→</div>
+          <div class="comm-node">
+            <div class="mini-preview">Files / Checklist / Call</div>
+            <span class="comm-tag">03 · Handover</span>
+            <p>Clean delivery with source files, GeM listing, or scheme shortlist.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-banner reveal">
         <div>
-          <div class="eyebrow" style="color: #93c5fd;">The Room · Reviewed Entry</div>
-          <h2 class="display" style="font-size: 1.85rem; color: #ffffff; margin-bottom: 0.4rem;">
+          <span class="eyebrow" style="color: var(--brand-orange);">The Room · Reviewed Entry</span>
+          <h2 class="display" style="font-size: 1.9rem; color: var(--dark-band-text); margin-bottom: 0.4rem;">
             A smaller conversation for TN CNC & precision engineering.
           </h2>
-          <p style="color: #cbd5e1; max-width: 580px; font-size: 0.94rem;">
+          <p style="opacity: 0.82; max-width: 560px; font-size: 0.94rem;">
             Members receive a weekly digest and early access to Porul.in sector intelligence before public publication. Every application is read by a person.
           </p>
         </div>
-        <a href="/the-room/" class="btn btn-primary" style="flex-shrink: 0;">Read about The Room →</a>
+        <a href="/the-room/" class="btn btn-room" style="flex-shrink: 0;">Read about The Room →</a>
       </div>
 
-      <div class="bottom-cta">
-        <h2 class="display" style="font-size: 2rem;">Let's talk about your business.</h2>
-        <p style="color: var(--text-muted); margin: 0.4rem 0 1.25rem;">
+      <div class="bottom-cta reveal">
+        <h2 class="display" style="font-size: 2.3rem;">Let's talk about your business.</h2>
+        <p style="color: var(--text-muted); margin: 0.45rem 0 1.4rem;">
           A website, a GeM listing, marketing, or a scheme assessment.
         </p>
         <a href="/enquire/" class="btn btn-primary">Start with what you need help with →</a>
@@ -373,18 +410,26 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       scroll-margin-top: 84px;
     }
 
-    /* FIRST SCREEN LOCK */
-@media (min-width: 901px) {
-      .first-screen {
+    /* HERO LOAD ANIMATIONS */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-anim-1 { animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .hero-anim-2 { animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
+    .hero-anim-3 { animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both; }
+
+    /* HERO */
+    .hero {
+      padding: 4.5rem 0;
+    }
+
+    @media (min-width: 901px) {
+      .hero {
         min-height: calc(100vh - 68px);
         display: flex;
-        flex-direction: column;
-        justify-content: center;
-        gap: 3.5rem;
-        padding: 2rem 0;
-      }
-      .hero {
-        padding: 0;
+        align-items: center;
       }
     }
 
@@ -396,27 +441,26 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     }
 
     .hero-title {
-      font-size: clamp(2.5rem, 4.8vw, 3.85rem);
-      line-height: 1.08;
-      margin-bottom: 1.5rem;
+      font-size: clamp(2.8rem, 5.4vw, 4.35rem);
+      line-height: 1.04;
+      margin-bottom: 1.35rem;
     }
 
-    .hero-title span,
-    .text-link,
-    .card-icon,
-    .card-num,
-    .card-links,
-    .step-badge,
-    .guide-tag,
-    .qa-action,
-    .read-more {
-      color: var(--accent-text);
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-trust {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      letter-spacing: 0.01em;
     }
 
     .hero-sub {
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       color: var(--text-muted);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.65rem;
       line-height: 1.65;
     }
 
@@ -426,44 +470,44 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       gap: 0.75rem;
     }
 
-    .trust-pills {
+    /* SLOW MATTE PROOF MARQUEE */
+    .marquee-band {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 0.95rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .marquee-track {
       display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
+      width: max-content;
+      animation: marqueeScroll 38s linear infinite;
     }
 
-    .trust-pills span {
-      font-size: 0.78rem;
+    .marquee-band:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .marquee-content {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      padding-right: 1.5rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
       color: var(--text-muted);
-      border: 1px solid var(--border);
-      padding: 0.25rem 0.7rem;
-      border-radius: 999px;
     }
 
-    /* PROOF STRIP */
-.proof-strip {
-      border-top: none;
-      padding: 0;
-      background: transparent;
+    .marquee-content .sep {
+      color: var(--accent);
     }
 
-    .proof-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.75rem;
-    }
-
-.proof-item strong {
-      display: block;
-      font-family: var(--font-display);
-      font-size: 1.32rem;
-      color: var(--text);
-      margin-bottom: 0.15rem;
-    }
-
-    .proof-item span {
-      font-size: 0.88rem;
-      color: var(--text-muted);
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
     }
 
     /* SECTION HEADS */
@@ -476,12 +520,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       justify-content: space-between;
       align-items: flex-end;
       gap: 1rem;
-      margin-bottom: 2rem;
+      margin-bottom: 2.25rem;
     }
 
     .section-title {
-      font-size: clamp(1.75rem, 3vw, 2.35rem);
-      line-height: 1.18;
+      font-size: clamp(2rem, 3.4vw, 2.7rem);
+      line-height: 1.12;
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--accent);
     }
 
     .section-sub {
@@ -491,14 +540,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     }
 
     .text-link {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
+      color: var(--accent);
       white-space: nowrap;
     }
 
-    /* SERVICES: SPACIOUS HALF-HEIGHT ZIG-ZAG + ZERO-SHIFT HOVER */
+    /* SERVICES: HALF-HEIGHT ZIG-ZAG + ZERO-SHIFT HOVER */
     .zigzag-grid {
-      position: relative;
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 3rem 3.25rem;
@@ -507,10 +556,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     .service-card {
       background: var(--surface);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 4px;
       padding: 1.85rem;
       box-shadow: var(--shadow);
       display: flex;
@@ -520,9 +567,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     }
 
     .service-card.offset {
-      margin-top: 6.5rem;
+      margin-top: 6rem;
     }
 
+    .service-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
 
     .card-top {
       display: flex;
@@ -534,34 +585,33 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .card-icon {
       width: 22px;
       height: 22px;
+      color: var(--accent);
       flex-shrink: 0;
       margin-top: 0.25rem;
     }
 
     .card-num {
       display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      margin-bottom: 0.25rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
     }
 
     .service-card h3 {
-      font-size: 1.18rem;
-      font-weight: 700;
-      margin-bottom: 0.5rem;
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 400;
+      margin-bottom: 0.45rem;
     }
 
     .card-body {
       position: relative;
     }
 
-    .card-lead {
-      font-size: 0.93rem;
-      color: var(--text-muted);
-    }
-
-    .card-hover-details {
-      font-size: 0.88rem;
+    .card-lead, .card-hover-details {
+      font-size: 0.92rem;
       color: var(--text-muted);
     }
 
@@ -573,10 +623,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     @media (min-width: 901px) {
       .service-card {
-        height: 270px;
+        height: 265px;
       }
       .card-body {
-        height: 100px;
+        height: 98px;
         overflow: hidden;
       }
       .card-lead, .card-hover-details {
@@ -616,6 +666,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       gap: 1.25rem;
       font-size: 0.86rem;
       font-weight: 600;
+      color: var(--accent);
     }
 
     /* CURVED SCROLL-DRAW PIPELINE */
@@ -648,24 +699,19 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       width: 48%;
     }
 
-    .node-left {
-      align-self: flex-start;
-    }
-
-    .node-right {
-      align-self: flex-end;
-    }
+    .node-left { align-self: flex-start; }
+    .node-right { align-self: flex-end; }
 
     .node-dot {
       flex-shrink: 0;
-      width: 42px;
-      height: 42px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
-      background: var(--surface-solid);
+      background: var(--surface);
       border: 2px solid var(--border);
       color: var(--text-muted);
-      font-weight: 700;
-      font-size: 0.85rem;
+      font-weight: 600;
+      font-size: 0.82rem;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -676,78 +722,83 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .curve-node.reached .node-dot {
       background: var(--accent);
       border-color: var(--accent);
-      color: #ffffff;
+      color: var(--surface);
     }
 
     .node-card {
-      background: var(--surface-solid);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem 1.2rem;
+      border-radius: 4px;
+      padding: 1.15rem 1.3rem;
       box-shadow: var(--shadow);
       transition: border-color 0.25s ease;
     }
 
     .curve-node.reached .node-card {
-      border-color: var(--accent-text);
+      border-color: var(--accent);
     }
 
-    .step-badge {
-      display: inline-block;
-      font-size: 0.72rem;
-      padding: 0.15rem 0.55rem;
-      border-radius: 999px;
-      background: var(--accent-soft);
+    .step-label {
+      display: block;
+      font-size: 0.74rem;
       font-weight: 600;
-      margin-bottom: 0.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
     }
 
     .node-card h4 {
       font-size: 1rem;
-      margin-bottom: 0.2rem;
+      margin-bottom: 0.25rem;
     }
 
     .node-card p {
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
     }
 
-    /* PRACTICAL GUIDES */
+    /* PRACTICAL GUIDES: LEFT ACCENT BORDER */
     .qa-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 1.25rem;
+      gap: 1.35rem;
     }
 
     .qa-card {
-      background: var(--surface-solid);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.35rem;
+      border-left: 3px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.4rem;
       display: flex;
       flex-direction: column;
       gap: 0.6rem;
-      transition: border-color 0.18s, transform 0.18s;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-
+    .qa-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
 
     .guide-tag {
-      align-self: flex-start;
       font-size: 0.74rem;
       font-weight: 600;
-      padding: 0.2rem 0.55rem;
-      border-radius: 6px;
-      background: var(--accent-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
     }
 
     .qa-card h3 {
-      font-size: 1.02rem;
-      line-height: 1.35;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      line-height: 1.28;
     }
 
     .qa-card p {
-      font-size: 0.87rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
     }
 
@@ -756,98 +807,179 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       padding-top: 0.4rem;
       font-size: 0.84rem;
       font-weight: 600;
+      color: var(--accent);
     }
 
-    /* EDITORIAL SPLIT */
+    /* CLOSER TO THE WORK: FUME-STYLE CLEAN PHOTOGRAPHY */
     .editorial-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
+      gap: 2rem;
     }
 
     .editorial-card {
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.35rem;
-      background: var(--surface-solid);
       display: flex;
       flex-direction: column;
-      gap: 0.6rem;
-      transition: border-color 0.18s, transform 0.18s;
+      gap: 0.65rem;
     }
 
-	/* WHITE HOVER SHADOW/BORDER IN DARK MODE */
-    .service-card:hover,
-    .qa-card:hover,
-    .editorial-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--hover-border);
-      box-shadow: var(--hover-shadow);
-    }
-
-    .editorial-thumb {
-      position: relative;
-      height: 140px;
-      border-radius: 8px;
+    .fume-frame {
+      aspect-ratio: 4 / 3;
+      border-radius: 4px;
       overflow: hidden;
-      background: linear-gradient(135deg, #0f172a, #1e3a8a);
-      color: #f8fafc;
-      display: flex;
-      align-items: flex-end;
-      padding: 0.75rem 1rem;
-      font-size: 0.8rem;
-      font-weight: 600;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      margin-bottom: 0.35rem;
     }
 
-    .editorial-thumb.has-photo img {
-      position: absolute;
-      inset: 0;
+    .fume-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      filter: brightness(0.65);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .editorial-thumb span {
-      position: relative;
-      z-index: 1;
+    .editorial-card:hover .fume-frame img {
+      transform: scale(1.03);
     }
 
-    .thumb-policy {
-      background: linear-gradient(135deg, #111827, #334155);
+    .policy-plate {
+      background: var(--dark-band);
+      color: var(--dark-band-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .plate-inner {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .plate-kicker {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--brand-orange);
+      font-weight: 600;
+    }
+
+    .plate-stat {
+      font-family: var(--font-display);
+      font-size: 2.4rem;
+    }
+
+    .plate-sub {
+      font-size: 0.84rem;
+      opacity: 0.75;
     }
 
     .editorial-meta {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
       color: var(--text-muted);
     }
 
     .editorial-card h3 {
-      font-size: 1.12rem;
-      line-height: 1.32;
+      font-size: 1.45rem;
+      line-height: 1.22;
     }
 
     .editorial-card p {
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       color: var(--text-muted);
     }
 
     .read-more {
-      margin-top: auto;
+      margin-top: 0.25rem;
       font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* 3-NODE COMMUNICATION FLOW */
+    .comm-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .comm-head {
+      margin-bottom: 1.5rem;
+    }
+
+    .comm-diagram {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .comm-node {
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1.15rem;
+      background: var(--bg);
+    }
+
+    .mini-preview {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.35rem 0.6rem;
+      border: 1px dashed var(--border);
+      background: var(--surface);
+      color: var(--text);
+      margin-bottom: 0.65rem;
+      border-radius: 3px;
+    }
+
+    .comm-tag {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .comm-node p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .comm-connector {
+      font-size: 1.25rem;
+      color: var(--accent);
       font-weight: 600;
     }
 
     /* THE ROOM & BOTTOM CTA */
     .room-banner {
-      background: var(--room-bg);
-      color: var(--room-text);
-      border-radius: 16px;
-      padding: 2rem;
+      background: var(--dark-band);
+      color: var(--dark-band-text);
+      border-radius: 4px;
+      padding: 2.25rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 1.5rem;
+    }
+
+    .btn-room {
+      background: var(--dark-band-text);
+      color: var(--dark-band);
+    }
+
+    .btn-room:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
     }
 
     .bottom-cta {
@@ -857,14 +989,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     @media (max-width: 900px) {
       .hero {
-        padding: 3rem 0;
+        padding: 3.25rem 0;
       }
-      .hero-grid, .zigzag-grid, .qa-grid, .editorial-grid {
+      .hero-grid, .zigzag-grid, .qa-grid, .editorial-grid, .comm-diagram {
         grid-template-columns: 1fr;
         gap: 1.5rem;
       }
-      .proof-grid {
-        grid-template-columns: 1fr 1fr;
+      .comm-connector {
+        transform: rotate(90deg);
+        text-align: center;
       }
       .service-card.offset {
         margin-top: 0;
@@ -873,7 +1006,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         width: 100%;
       }
       .curve-svg {
-        opacity: 0.35;
+        opacity: 0.3;
       }
       .room-banner, .section-head-split {
         flex-direction: column;
