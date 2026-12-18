@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout>
-  <!-- 1. PURE, SPACIOUS HERO (BERRY READER STYLE) -->
+  <!-- 1. PURE, SPACIOUS HERO -->
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-left hero-anim-1">
@@ -62,7 +62,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <!-- 2. SERVICES: STAGGERED HALF-HEIGHT ZIG-ZAG + ZERO-SHIFT HOVER -->
+  <!-- 2. SERVICES: STAGGERED HALF-HEIGHT ZIG-ZAG + PRONOUNCED GLIDE -->
   <section id="services" class="section section-alt">
     <div class="container">
       <div class="section-head reveal">
@@ -98,7 +98,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
         </article>
 
-        <article class="service-card offset reveal" style="transition-delay: 100ms;">
+        <article class="service-card offset reveal" style="transition-delay: 140ms;">
           <div class="card-top">
             <div>
               <span class="card-num">02</span>
@@ -122,7 +122,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
         </article>
 
-        <article class="service-card reveal" style="transition-delay: 160ms;">
+        <article class="service-card reveal" style="transition-delay: 200ms;">
           <div class="card-top">
             <div>
               <span class="card-num">03</span>
@@ -145,7 +145,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
         </article>
 
-        <article class="service-card offset reveal" style="transition-delay: 240ms;">
+        <article class="service-card offset reveal" style="transition-delay: 320ms;">
           <div class="card-top">
             <div>
               <span class="card-num">04</span>
@@ -189,14 +189,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <path
             d="M 140 50 C 480 50, 660 110, 640 185 C 620 260, 180 240, 160 325 C 140 410, 440 450, 660 470"
             stroke="var(--border)"
-            stroke-width="4"
+            stroke-width="6"
             stroke-linecap="round"
           />
           <path
             id="curve-progress"
             d="M 140 50 C 480 50, 660 110, 640 185 C 620 260, 180 240, 160 325 C 140 410, 440 450, 660 470"
             stroke="var(--accent)"
-            stroke-width="4"
+            stroke-width="6"
             stroke-linecap="round"
           />
         </svg>
@@ -242,7 +242,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <!-- 4. PRACTICAL GUIDES (LEFT ACCENT BORDER + SEQUENTIAL FADE) -->
+  <!-- 4. PRACTICAL GUIDES (LEFT ACCENT BORDER + SLOWER SEQUENTIAL GLIDE) -->
   <section class="section section-alt">
     <div class="container">
       <div class="section-head-split reveal">
@@ -261,14 +261,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <span class="qa-action">Read checklist →</span>
         </a>
 
-        <a href="/guides/gem-catalogue-rejected/" class="qa-card reveal" style="transition-delay: 110ms;">
+        <a href="/guides/gem-catalogue-rejected/" class="qa-card reveal" style="transition-delay: 220ms;">
           <span class="guide-tag">GeM</span>
           <h3>What can you do when a catalogue is rejected?</h3>
           <p>Start with the exact rejection reason in your seller account instead of re-submitting unchanged.</p>
           <span class="qa-action">Read checklist →</span>
         </a>
 
-        <a href="/guides/msme-incentives-after-machinery-purchase/" class="qa-card reveal" style="transition-delay: 220ms;">
+        <a href="/guides/msme-incentives-after-machinery-purchase/" class="qa-card reveal" style="transition-delay: 440ms;">
           <span class="guide-tag">Schemes</span>
           <h3>Already bought machinery? Here's what to check.</h3>
           <p>Check your state incentive window (like TN portal & Karnataka 2025–30 rules) against invoice dates.</p>
@@ -301,7 +301,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <span class="read-more">Read the story →</span>
         </a>
 
-        <a href="/intelligence/pli-scheme-tn-precision-engineering/" class="editorial-card reveal" style="transition-delay: 120ms;">
+        <a href="/intelligence/pli-scheme-tn-precision-engineering/" class="editorial-card reveal" style="transition-delay: 180ms;">
           <div class="fume-frame policy-plate">
             <div class="plate-inner">
               <span class="plate-kicker">Sector Intelligence</span>
@@ -318,36 +318,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <!-- 6. 3-NODE COMMUNICATION FLOW + THE ROOM + FINAL CTA -->
+  <!-- 6. THE ROOM + FINAL CTA -->
   <section class="section section-alt">
     <div class="container">
-      <div class="comm-box reveal">
-        <div class="comm-head">
-          <span class="eyebrow">05 — Communication Flow</span>
-          <h3 class="display" style="font-size: 1.75rem;">How your request turns into delivered work</h3>
-        </div>
-
-        <div class="comm-diagram">
-          <div class="comm-node">
-            <div class="mini-preview">WhatsApp / Browser Brief</div>
-            <span class="comm-tag">01 · You (MSME)</span>
-            <p>Share your requirement in plain words—zero sensitive docs.</p>
-          </div>
-          <div class="comm-connector" aria-hidden="true">→</div>
-          <div class="comm-node">
-            <div class="mini-preview">Written Scope + Fee</div>
-            <span class="comm-tag">02 · Porul Review</span>
-            <p>We confirm fit, exact deliverables, and fee before work starts.</p>
-          </div>
-          <div class="comm-connector" aria-hidden="true">→</div>
-          <div class="comm-node">
-            <div class="mini-preview">Files / Checklist / Call</div>
-            <span class="comm-tag">03 · Handover</span>
-            <p>Clean delivery with source files, GeM listing, or scheme shortlist.</p>
-          </div>
-        </div>
-      </div>
-
       <div class="room-banner reveal">
         <div>
           <span class="eyebrow" style="color: var(--brand-orange);">The Room · Reviewed Entry</span>
@@ -410,15 +383,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       scroll-margin-top: 84px;
     }
 
-    /* HERO LOAD ANIMATIONS */
     @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(14px); }
+      from { opacity: 0; transform: translateY(18px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    .hero-anim-1 { animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; }
-    .hero-anim-2 { animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
-    .hero-anim-3 { animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both; }
+    .hero-anim-1 { animation: fadeSlideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .hero-anim-2 { animation: fadeSlideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both; }
+    .hero-anim-3 { animation: fadeSlideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both; }
 
     /* HERO */
     .hero {
@@ -427,7 +399,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     @media (min-width: 901px) {
       .hero {
-        min-height: calc(100vh - 68px);
+        min-height: clamp(520px, calc(100vh - 68px), 820px);
         display: flex;
         align-items: center;
       }
@@ -563,7 +535,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.2s ease, border-color 0.2s ease, opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .service-card.offset {
@@ -758,7 +730,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       color: var(--text-muted);
     }
 
-    /* PRACTICAL GUIDES: LEFT ACCENT BORDER */
+    /* PRACTICAL GUIDES: LEFT ACCENT BORDER + SLOWER SEQUENTIAL GLIDE */
     .qa-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -774,7 +746,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       display: flex;
       flex-direction: column;
       gap: 0.6rem;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.2s ease;
     }
 
     .qa-card:hover {
@@ -827,7 +801,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       aspect-ratio: 4 / 3;
       border-radius: 4px;
       overflow: hidden;
-      background: var(--bg-alt);
+      background: #e1dcd3;
       border: 1px solid var(--border);
       margin-bottom: 0.35rem;
     }
@@ -836,7 +810,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      mix-blend-mode: multiply;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .editorial-card:hover .fume-frame img {
@@ -901,65 +876,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       color: var(--accent);
     }
 
-    /* 3-NODE COMMUNICATION FLOW */
-    .comm-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 2rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .comm-head {
-      margin-bottom: 1.5rem;
-    }
-
-    .comm-diagram {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr auto 1fr;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    .comm-node {
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 1.15rem;
-      background: var(--bg);
-    }
-
-    .mini-preview {
-      font-size: 0.76rem;
-      font-weight: 600;
-      padding: 0.35rem 0.6rem;
-      border: 1px dashed var(--border);
-      background: var(--surface);
-      color: var(--text);
-      margin-bottom: 0.65rem;
-      border-radius: 3px;
-    }
-
-    .comm-tag {
-      display: block;
-      font-size: 0.74rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 0.25rem;
-    }
-
-    .comm-node p {
-      font-size: 0.86rem;
-      color: var(--text-muted);
-    }
-
-    .comm-connector {
-      font-size: 1.25rem;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
     /* THE ROOM & BOTTOM CTA */
     .room-banner {
       background: var(--dark-band);
@@ -991,13 +907,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       .hero {
         padding: 3.25rem 0;
       }
-      .hero-grid, .zigzag-grid, .qa-grid, .editorial-grid, .comm-diagram {
+      .hero-grid, .zigzag-grid, .qa-grid, .editorial-grid {
         grid-template-columns: 1fr;
         gap: 1.5rem;
-      }
-      .comm-connector {
-        transform: rotate(90deg);
-        text-align: center;
       }
       .service-card.offset {
         margin-top: 0;
